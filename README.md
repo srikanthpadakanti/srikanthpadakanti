@@ -67,11 +67,11 @@ Senior software engineer who builds and scales distributed systems. Passionate a
 **:zap: Recent Activity:**
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#7373](https://github.com/opensearch-project/data-prepper/pull/7373) in [opensearch-project/data-prepper](https://github.com/opensearch-project/data-prepper)
-2. 🗣 Commented on [#7248](https://github.com/opensearch-project/data-prepper/pull/7248#issuecomment-7786263896) in [opensearch-project/data-prepper](https://github.com/opensearch-project/data-prepper)
-3. 🗣 Commented on [#7372](https://github.com/opensearch-project/data-prepper/pull/7372#issuecomment-7716763495) in [opensearch-project/data-prepper](https://github.com/opensearch-project/data-prepper)
-4. ❌ Closed PR [#7372](https://github.com/opensearch-project/data-prepper/pull/7372) in [opensearch-project/data-prepper](https://github.com/opensearch-project/data-prepper)
-5. 💪 Opened PR [#7374](https://github.com/opensearch-project/data-prepper/pull/7374) in [opensearch-project/data-prepper](https://github.com/opensearch-project/data-prepper)
+1. 🗣 Commented on [#7299](https://github.com/opensearch-project/data-prepper/issues/7299#issuecomment-8142686327) in [opensearch-project/data-prepper](https://github.com/opensearch-project/data-prepper)
+2. 🗣 Commented on [#7299](https://github.com/opensearch-project/data-prepper/issues/7299#issuecomment-8141490060) in [opensearch-project/data-prepper](https://github.com/opensearch-project/data-prepper)
+3. 🗣 Commented on [#7327](https://github.com/opensearch-project/data-prepper/issues/7327#issuecomment-8141489714) in [opensearch-project/data-prepper](https://github.com/opensearch-project/data-prepper)
+4. 🗣 Commented on [#7297](https://github.com/opensearch-project/data-prepper/issues/7297#issuecomment-8141489329) in [opensearch-project/data-prepper](https://github.com/opensearch-project/data-prepper)
+5. 🎉 Merged PR [#7373](https://github.com/opensearch-project/data-prepper/pull/7373) in [opensearch-project/data-prepper](https://github.com/opensearch-project/data-prepper)
 <!--END_SECTION:activity-->
 
 <p align="center">
